@@ -1516,3 +1516,19 @@ html:not([dir=rtl]) .home-v7.inner-v4 .numbered-clinical h2{font-family:Manrope,
 
 /* Physician biography title — match header typography. */
 html:not([dir=rtl]) .home-v7.inner-v4 .bio-v74 h1#hero-title{font-family:Manrope,system-ui,sans-serif;font-weight:500}
+
+/* V7.4 — consistent Manrope headings, preserving sizing and spacing. */
+html:not([dir=rtl]) .home-v7 :is(h1,h2,.v7-specialties),
+html:not([dir=rtl]) .home-v7 .hero__copy h1.name-signature,
+html:not([dir=rtl]) .home-v7.inner-v4 .hero--inner h1,
+html:not([dir=rtl]) .home-v7.inner-v4 main h2:not(.appointment-card h2),
+html:not([dir=rtl]) .home-v7.inner-v4.utility-v4 main h1,
+html:not([dir=rtl]) .home-v7 .section__head h2,
+html:not([dir=rtl]) .home-v7 .appointment-card h2,
+html:not([dir=rtl]) .home-v7 .v7-special h2,
+html:not([dir=rtl]) .home-v7 .v7-practical-copy h2,
+html:not([dir=rtl]) .home-v7 .hero__copy .hero__credentials.specialty-signature{
+  font-family:Manrope,system-ui,sans-serif;
+  font-weight:500;
+}
+html:not([dir=rtl]) .home-v7 .v7-name{white-space:normal;overflow-wrap:normal}
