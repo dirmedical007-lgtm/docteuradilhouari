@@ -24,7 +24,7 @@
   <meta property="og:image:height" content="559" />
 
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="../styles.css?v=20261129-v74" />
+  <link rel="stylesheet" href="../styles.css?v=20261129-v8" />
 
   <!-- JSON-LD -->
   <script type="application/ld+json">
@@ -116,7 +116,7 @@
         <a href="/#faq">FAQ</a>
         <a href="/#contact">Contact</a>
         <a class="btn btn--primary" href="tel:+212717173088">Prendre rendez-vous</a>
-        <a class="btn btn--outline btn--wa" href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20prendre%20un%20rendez-vous%20au%20Cabinet%20m%C3%A9dical%20Dr%20Adil%20HOUARI.%20Merci%20de%20me%20proposer%20un%20cr%C3%A9neau." target="_blank" rel="noopener" aria-label="Ouvrir WhatsApp pour contacter le cabinet">WhatsApp</a>
+        <a class="btn btn--outline btn--wa" href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20%C3%AAtre%20rappel%C3%A9(e)%20pour%20convenir%20d%E2%80%99un%20rendez-vous." target="_blank" rel="noopener" aria-label="Ouvrir WhatsApp pour contacter le cabinet">WhatsApp</a>
         <a class="btn btn--ghost" href="../en/" aria-label="Switch to English version">EN</a>
         <a class="btn btn--ghost" href="../ar/" aria-label="النسخة العربية">AR</a>
       </nav>
@@ -221,7 +221,7 @@
       <div class="container">
         <header class="section__head">
           <h2>Prendre rendez-vous</h2>
-          <p class="muted">Par téléphone ou via le formulaire ci-dessous.</p>
+          <p class="muted">Par téléphone ou en demandant un rappel sur WhatsApp.</p>
         </header>
         <div class="grid grid--2">
 
@@ -233,7 +233,7 @@
               <a href="tel:+212521249030" class="btn btn--ghost">+212 5 21 24 90 30</a>
             </p>
             <p style="margin-top:0.75rem">
-              <a href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20une%20visite%20m%C3%A9dicale%20%C3%A0%20domicile%20%E2%80%94%20Cabinet%20m%C3%A9dical%20Dr%20Adil%20HOUARI."
+              <a href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20%C3%AAtre%20rappel%C3%A9(e)%20pour%20convenir%20d%E2%80%99un%20rendez-vous."
                  class="btn btn--wa"
                  target="_blank"
                  rel="noopener noreferrer"
@@ -250,42 +250,7 @@
           </div>
 
           <div class="card card--elev">
-            <form class="form"
-                  id="contact-form"
-                  novalidate
-                  aria-label="Formulaire de demande de visite à domicile">
-              <input type="hidden" name="access_key" value="918ebe93-59d9-4e98-8cf9-ec641cb0d531">
-              <input type="hidden" name="subject" value="Demande visite à domicile — adilhouari.pro">
-              <input type="hidden" name="from_name" value="Site adilhouari.pro">
-              <input type="hidden" name="redirect" value="false">
-              <div class="hp-field" aria-hidden="true">
-                <label for="hp_website">Ne pas remplir</label>
-                <input type="text" id="hp_website" name="hp_website" tabindex="-1" autocomplete="off">
-              </div>
-              <div class="field">
-                <label for="name">Nom complet <span aria-hidden="true">*</span></label>
-                <input type="text" id="name" name="name" required autocomplete="name"
-                       aria-required="true" aria-describedby="name-hint">
-                <span class="hint" id="name-hint">Prénom et nom de famille</span>
-              </div>
-              <div class="field">
-                <label for="phone">Téléphone <span aria-hidden="true">*</span></label>
-                <input type="tel" id="phone" name="phone" required autocomplete="tel"
-                       aria-required="true" placeholder="0X XX XX XX XX">
-              </div>
-              <div class="field">
-                <label for="address">Adresse de la visite <span aria-hidden="true">*</span></label>
-                <input type="text" id="address" name="address" required
-                       aria-required="true" placeholder="Rue, quartier, ville">
-              </div>
-              <div class="field">
-                <label for="message">Message (optionnel)</label>
-                <textarea id="message" name="message" rows="3"
-                          placeholder="Motif de la visite, précisions…"></textarea>
-              </div>
-              <button type="submit" class="btn btn--primary">Envoyer la demande</button>
-              <div class="form-result" id="form-result" role="status" aria-live="polite" hidden></div>
-            </form>
+            <div class="v8-callback" id="contact-form"><p>Pour un rendez-vous ou une information administrative, contactez directement le cabinet. Le formulaire en ligne est temporairement indisponible.</p><div class="v8-contact-actions"><a class="btn btn--primary" href="tel:+212717173088">Appeler le cabinet</a><a class="btn btn--outline" href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20%C3%AAtre%20rappel%C3%A9(e)%20pour%20convenir%20d%E2%80%99un%20rendez-vous." target="_blank" rel="noopener noreferrer">Demander un rappel sur WhatsApp</a></div><p class="tiny muted">Ne transmettez pas de symptômes, résultats d’examens, ordonnances ou autres données médicales par WhatsApp ou email. En cas d’urgence, contactez les services d’urgence.</p><p class="tiny"><a href="/legal/confidentialite.html">Confidentialité</a></p></div>
           </div>
 
         </div>
@@ -324,9 +289,9 @@
     <div class="container footer__bottom">
       <p class="tiny muted">© 2026 Dr Adil HOUARI. Tous droits réservés.</p>
     </div>
-  </footer>
+  <div class="container v8-footer-legal"><a href="/legal/confidentialite.html">Confidentialité</a></div></footer>
 
-  <a href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20une%20visite%20m%C3%A9dicale%20%C3%A0%20domicile%20%E2%80%94%20Cabinet%20m%C3%A9dical%20Dr%20Adil%20HOUARI."
+  <a href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20%C3%AAtre%20rappel%C3%A9(e)%20pour%20convenir%20d%E2%80%99un%20rendez-vous."
      class="fab-wa"
      target="_blank"
      rel="noopener noreferrer"
@@ -336,7 +301,7 @@
     </svg>
   </a>
 
-  <script src="../script.js"></script>
-<nav class="mobile-contact" aria-label="Contact rapide"><a href="tel:+212717173088"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h4l2 5-3 2a14 14 0 0 0 7 7l2-3 5 2v4c0 1-1 2-2 2C10 22 2 14 2 5c0-1 1-2 2-2Z"/></svg><span>Appeler</span></a><a href="https://wa.me/212717173088" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-9.5 9L3 22l1.7-5.2A9 9 0 1 1 21 11.5Z"/><path d="M8 12h8"/></svg><span>WhatsApp</span></a><a href="https://share.google/kmEvQgXQUYXP6X67I" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Itinéraire</span></a></nav>
+  <script src="../script.js?v=20261129-v8"></script>
+<nav class="mobile-contact" aria-label="Contact rapide"><a href="tel:+212717173088"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h4l2 5-3 2a14 14 0 0 0 7 7l2-3 5 2v4c0 1-1 2-2 2C10 22 2 14 2 5c0-1 1-2 2-2Z"/></svg><span>Appeler</span></a><a href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20%C3%AAtre%20rappel%C3%A9(e)%20pour%20convenir%20d%E2%80%99un%20rendez-vous." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-9.5 9L3 22l1.7-5.2A9 9 0 1 1 21 11.5Z"/><path d="M8 12h8"/></svg><span>WhatsApp</span></a><a href="https://share.google/kmEvQgXQUYXP6X67I" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Itinéraire</span></a></nav>
 </body>
 </html>

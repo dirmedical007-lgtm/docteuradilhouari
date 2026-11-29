@@ -29,7 +29,7 @@
   <meta property="og:image:height" content="559" />
 
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="../styles.css?v=20261129-v74" />
+  <link rel="stylesheet" href="../styles.css?v=20261129-v8" />
   <style>
     /* RTL overrides */
     body { font-family: 'Segoe UI', Tahoma, 'Noto Sans Arabic', Arial, sans-serif; }
@@ -349,7 +349,7 @@
       "name": "كيف أحجز موعداً؟",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "عبر الهاتف: +212 7 17 17 30 88 أو +212 5 21 24 90 30 . يمكنك أيضاً استخدام نموذج الاتصال أدناه."
+        "text": "عبر الهاتف: +212 7 17 17 30 88 أو +212 5 21 24 90 30 . يمكنك أيضاً طلب معاودة الاتصال عبر واتساب دون إرسال بيانات طبية."
       }
     },
     {
@@ -423,7 +423,7 @@
         <a href="#faq">الأسئلة الشائعة</a>
         <a href="#contact">اتصل بنا</a>
         <a class="btn btn--primary" href="tel:+212717173088">حجز موعد</a>
-        <a class="btn btn--outline btn--wa" href="https://wa.me/212717173088?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D9%87%D9%88%D8%A7%D8%B1%D9%8A%20%D8%B9%D8%A7%D8%AF%D9%84.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D8%AD%20%D9%88%D9%82%D8%AA%20%D9%85%D9%86%D8%A7%D8%B3%D8%A8." target="_blank" rel="noopener" aria-label="فتح واتساب للتواصل مع العيادة">واتساب</a>
+        <a class="btn btn--outline btn--wa" href="https://wa.me/212717173088?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A3%D9%86%20%D8%AA%D8%AA%D8%B5%D9%84%20%D8%A8%D9%8A%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF%20%D9%85%D9%88%D8%B9%D8%AF." target="_blank" rel="noopener" aria-label="فتح واتساب للتواصل مع العيادة">واتساب</a>
         <a class="btn btn--ghost" href="../" aria-label="النسخة الفرنسية">FR</a>
         <a class="btn btn--ghost" href="../en/" aria-label="النسخة الإنجليزية">EN</a>
       </nav>
@@ -601,8 +601,7 @@
             </p>
 
             <div class="map card">
-              <iframe title="خريطة — عيادة الدكتور هواري عادل" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-                src="https://maps.google.com/maps?q=Cabinet+m%C3%A9dical+Dr+Adil+HOUARI+Bouskoura+Maroc&output=embed" width="100%" height="260" style="border:0;" allowfullscreen></iframe>
+              <div class="v8-map" data-map-src="https://maps.google.com/maps?q=Cabinet+m%C3%A9dical+Dr+Adil+HOUARI+Bouskoura+Maroc&amp;output=embed" data-map-title="خريطة — عيادة الدكتور هواري عادل"><p>يتم تحميل الخريطة عند طلبك فقط. قد تعالج غوغل بيانات الاتصال عندئذ.</p><button type="button" class="btn btn--outline v8-map-load">عرض خريطة غوغل</button><p><a href="https://share.google/kmEvQgXQUYXP6X67I" target="_blank" rel="noopener noreferrer">فتح الاتجاهات على خرائط غوغل</a></p></div>
             </div>
 
             <div class="split">
@@ -667,7 +666,7 @@
             <summary>كيف أحجز موعداً؟</summary>
             <div class="faq__body">
               عبر الهاتف: <a href="tel:+212717173088">+212 7 17 17 30 88</a> أو <a href="tel:+212521249030">+212 5 21 24 90 30</a>.
-              يمكنك أيضاً استخدام نموذج الاتصال أدناه.
+              يمكنك أيضاً طلب معاودة الاتصال عبر واتساب دون إرسال بيانات طبية.
             </div>
           </details>
 
@@ -728,53 +727,9 @@
           </div>
 
           <div class="card card--elev">
-            <h3>إرسال رسالة</h3>
+            <h3>طلب معاودة الاتصال</h3>
 
-            <form id="contactForm" class="form" novalidate>
-              <input type="hidden" name="access_key" value="918ebe93-59d9-4e98-8cf9-ec641cb0d531" />
-              <input type="hidden" name="subject" value="رسالة من adilhouari.pro/ar" />
-              <input type="hidden" name="from_name" value="عيادة الدكتور هواري عادل" />
-              <div class="hp-field" aria-hidden="true">
-                <label for="hp_website">الموقع</label>
-                <input id="hp_website" name="hp_website" type="text" tabindex="-1" autocomplete="off" />
-              </div>
-
-              <div class="field">
-                <label for="name">الاسم</label>
-                <input id="name" name="name" type="text" autocomplete="name" required />
-                <p class="hint">يرجى إدخال اسمك.</p>
-              </div>
-
-              <div class="field">
-                <label for="phone">الهاتف</label>
-                <input id="phone" name="phone" type="tel" autocomplete="tel" required />
-                <p class="hint">يرجى إدخال رقم هاتف.</p>
-              </div>
-
-              <div class="field">
-                <label for="reason">السبب</label>
-                <select id="reason" name="reason" required>
-                  <option value="" selected>اختر…</option>
-                  <option value="موعد">حجز موعد</option>
-                  <option value="معلومات">استفسار</option>
-                  <option value="زيارة منزلية">زيارة منزلية</option>
-                  <option value="أخرى">أخرى</option>
-                </select>
-                <p class="hint">يرجى اختيار السبب.</p>
-              </div>
-
-              <div class="field">
-                <label for="message">الرسالة</label>
-                <textarea id="message" name="message" rows="5" required></textarea>
-                <p class="hint">يرجى كتابة رسالتك.</p>
-              </div>
-
-              <button class="btn btn--primary" type="submit" id="submitBtn">إرسال الرسالة</button>
-              <div id="formResult" class="form-result" role="alert" aria-live="polite"></div>
-              <p class="tiny muted" style="margin:8px 0 0;">
-                البريد الإلكتروني: <a href="mailto:dradil.houari@gmail.com">dradil.houari@gmail.com</a>
-              </p>
-            </form>
+            <div class="v8-callback" id="contactForm"><p>لحجز موعد أو للاستفسار الإداري، يرجى التواصل مباشرة مع العيادة. نموذج الاتصال الإلكتروني غير متاح مؤقتاً.</p><div class="v8-contact-actions"><a class="btn btn--primary" href="tel:+212717173088">اتصل بالعيادة</a><a class="btn btn--outline" href="https://wa.me/212717173088?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A3%D9%86%20%D8%AA%D8%AA%D8%B5%D9%84%20%D8%A8%D9%8A%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF%20%D9%85%D9%88%D8%B9%D8%AF." target="_blank" rel="noopener noreferrer">طلب معاودة الاتصال عبر واتساب</a></div><p class="tiny muted">يرجى عدم إرسال الأعراض أو نتائج التحاليل أو الوصفات أو أي بيانات طبية عبر واتساب أو البريد الإلكتروني. في حالات الطوارئ اتصل بخدمات الطوارئ.</p><p class="tiny"><a href="/legal/confidentialite.html">سياسة الخصوصية (بالفرنسية)</a></p></div>
 
             <p class="tiny muted" style="margin-top:14px;">
               <a href="../legal/mentions-legales.html">الإشعار القانوني</a> •
@@ -812,14 +767,14 @@
     <div class="container footer__bottom">
       <p class="tiny muted">© <span id="year"></span> عيادة الدكتور هواري عادل. جميع الحقوق محفوظة.</p>
     </div>
-  </footer>
+  <div class="container v8-footer-legal"><a href="/legal/confidentialite.html">سياسة الخصوصية (بالفرنسية)</a></div></footer>
 
-  <script src="../script.js" defer></script>
+  <script src="../script.js?v=20261129-v8" defer></script>
 
-  <a class="fab-wa" href="https://wa.me/212717173088?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%81%D9%8A%20%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%20%D9%87%D9%88%D8%A7%D8%B1%D9%8A%20%D8%B9%D8%A7%D8%AF%D9%84.%20%D9%8A%D8%B1%D8%AC%D9%89%20%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D8%AD%20%D9%88%D9%82%D8%AA%20%D9%85%D9%86%D8%A7%D8%B3%D8%A8." target="_blank" rel="noopener" aria-label="التواصل مع العيادة عبر واتساب">
+  <a class="fab-wa" href="https://wa.me/212717173088?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A3%D9%86%20%D8%AA%D8%AA%D8%B5%D9%84%20%D8%A8%D9%8A%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF%20%D9%85%D9%88%D8%B9%D8%AF." target="_blank" rel="noopener" aria-label="التواصل مع العيادة عبر واتساب">
     <span aria-hidden="true">💬</span><span class="sr-only">واتساب</span>
   </a>
 
-<nav class="mobile-contact" aria-label="وسائل الاتصال"><a href="tel:+212717173088"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h4l2 5-3 2a14 14 0 0 0 7 7l2-3 5 2v4c0 1-1 2-2 2C10 22 2 14 2 5c0-1 1-2 2-2Z"/></svg><span>اتصل</span></a><a href="https://wa.me/212717173088" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-9.5 9L3 22l1.7-5.2A9 9 0 1 1 21 11.5Z"/><path d="M8 12h8"/></svg><span>واتساب</span></a><a href="https://share.google/kmEvQgXQUYXP6X67I" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>الاتجاهات</span></a></nav>
+<nav class="mobile-contact" aria-label="وسائل الاتصال"><a href="tel:+212717173088"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h4l2 5-3 2a14 14 0 0 0 7 7l2-3 5 2v4c0 1-1 2-2 2C10 22 2 14 2 5c0-1 1-2 2-2Z"/></svg><span>اتصل</span></a><a href="https://wa.me/212717173088?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A3%D9%86%20%D8%AA%D8%AA%D8%B5%D9%84%20%D8%A8%D9%8A%20%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF%20%D9%85%D9%88%D8%B9%D8%AF." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-9.5 9L3 22l1.7-5.2A9 9 0 1 1 21 11.5Z"/><path d="M8 12h8"/></svg><span>واتساب</span></a><a href="https://share.google/kmEvQgXQUYXP6X67I" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>الاتجاهات</span></a></nav>
 </body>
 </html>
