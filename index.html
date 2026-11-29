@@ -29,7 +29,7 @@
   <meta property="og:image:height" content="559" />
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="styles.css?v=20261129-v8" />
+  <link rel="stylesheet" href="styles.css?v=20261129-v74" />
 
   <!-- JSON-LD: MedicalClinic + Physician -->
   <script type="application/ld+json">
@@ -332,7 +332,7 @@
       "name": "Comment prendre rendez-vous ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Par téléphone : +212 7 17 17 30 88 ou +212 5 21 24 90 30 . Vous pouvez aussi demander un rappel sur WhatsApp, sans transmettre de données médicales."
+        "text": "Par téléphone : +212 7 17 17 30 88 ou +212 5 21 24 90 30 . Vous pouvez aussi utiliser le formulaire de contact ci-dessous."
       }
     },
     {
@@ -431,7 +431,7 @@
         <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
         <a class="btn btn--primary" href="tel:+212717173088">Prendre rendez-vous</a>
-        <a class="btn btn--outline btn--wa" href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20%C3%AAtre%20rappel%C3%A9(e)%20pour%20convenir%20d%E2%80%99un%20rendez-vous." target="_blank" rel="noopener" aria-label="Ouvrir WhatsApp pour contacter le cabinet">WhatsApp</a>
+        <a class="btn btn--outline btn--wa" href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20prendre%20un%20rendez-vous%20au%20Cabinet%20m%C3%A9dical%20Dr%20Adil%20HOUARI.%20Merci%20de%20me%20proposer%20un%20cr%C3%A9neau." target="_blank" rel="noopener" aria-label="Ouvrir WhatsApp pour contacter le cabinet">WhatsApp</a>
         <a class="btn btn--ghost" href="en/" aria-label="Switch to English version">EN</a>
         <a class="btn btn--ghost" href="ar/" aria-label="النسخة العربية">AR</a>
       </nav>
@@ -614,7 +614,8 @@
             </address>
 
             <div class="map card">
-              <div class="v8-map" data-map-src="https://maps.google.com/maps?q=Cabinet+m%C3%A9dical+Dr+Adil+HOUARI+Bouskoura+Maroc&amp;output=embed" data-map-title="Carte — Cabinet médical Dr Adil HOUARI"><p>La carte est chargée uniquement à votre demande. Google peut alors traiter des données de connexion.</p><button type="button" class="btn btn--outline v8-map-load">Afficher la carte Google Maps</button><p><a href="https://share.google/kmEvQgXQUYXP6X67I" target="_blank" rel="noopener noreferrer">Ouvrir l’itinéraire dans Google Maps</a></p></div>
+              <iframe title="Carte — Cabinet médical Dr Adil HOUARI" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                src="https://maps.google.com/maps?q=Cabinet+m%C3%A9dical+Dr+Adil+HOUARI+Bouskoura+Maroc&output=embed" width="100%" height="260" style="border:0;" allowfullscreen></iframe>
             </div>
 
             <div class="split">
@@ -672,7 +673,7 @@
             <summary>Comment prendre rendez-vous ?</summary>
             <div class="faq__body">
               Par téléphone : <a href="tel:+212717173088">+212 7 17 17 30 88</a> ou <a href="tel:+212521249030">+212 5 21 24 90 30</a>.
-              Vous pouvez aussi demander un rappel sur WhatsApp, sans transmettre de données médicales.
+              Vous pouvez aussi utiliser le formulaire de contact ci-dessous.
             </div>
           </details>
 
@@ -754,9 +755,54 @@
           </div>
 
           <div class="card card--elev">
-            <h3>Demander un rappel</h3>
+            <h3>Envoyer un message</h3>
 
-            <div class="v8-callback" id="contactForm"><p>Pour un rendez-vous ou une information administrative, contactez directement le cabinet. Le formulaire en ligne est temporairement indisponible.</p><div class="v8-contact-actions"><a class="btn btn--primary" href="tel:+212717173088">Appeler le cabinet</a><a class="btn btn--outline" href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20%C3%AAtre%20rappel%C3%A9(e)%20pour%20convenir%20d%E2%80%99un%20rendez-vous." target="_blank" rel="noopener noreferrer">Demander un rappel sur WhatsApp</a></div><p class="tiny muted">Ne transmettez pas de symptômes, résultats d’examens, ordonnances ou autres données médicales par WhatsApp ou email. En cas d’urgence, contactez les services d’urgence.</p><p class="tiny"><a href="/legal/confidentialite.html">Confidentialité</a></p></div>
+            <form id="contactForm" class="form" novalidate>
+              <input type="hidden" name="access_key" value="918ebe93-59d9-4e98-8cf9-ec641cb0d531" />
+              <input type="hidden" name="subject" value="Message depuis adilhouari.pro" />
+              <input type="hidden" name="from_name" value="Cabinet médical Dr Adil HOUARI" />
+              <!-- Honeypot anti-spam : invisible pour les humains, rempli par les robots -->
+              <div class="hp-field" aria-hidden="true">
+                <label for="hp_website">Site web</label>
+                <input id="hp_website" name="hp_website" type="text" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <div class="field">
+                <label for="name">Nom</label>
+                <input id="name" name="name" type="text" autocomplete="name" required />
+                <p class="hint">Veuillez renseigner votre nom.</p>
+              </div>
+
+              <div class="field">
+                <label for="phone">Téléphone</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" required />
+                <p class="hint">Veuillez renseigner un numéro de téléphone.</p>
+              </div>
+
+              <div class="field">
+                <label for="reason">Motif</label>
+                <select id="reason" name="reason" required>
+                  <option value="" selected>Choisir…</option>
+                  <option value="Rendez-vous">Demande de rendez-vous</option>
+                  <option value="Information">Information</option>
+                  <option value="Visite à domicile">Visite à domicile</option>
+                  <option value="Autre">Autre</option>
+                </select>
+                <p class="hint">Veuillez sélectionner un motif.</p>
+              </div>
+
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+                <p class="hint">Veuillez écrire votre message.</p>
+              </div>
+
+              <button class="btn btn--primary" type="submit" id="submitBtn">Envoyer le message</button>
+              <div id="formResult" class="form-result" role="alert" aria-live="polite"></div>
+              <p class="tiny muted" style="margin:8px 0 0;">
+                Email : <a href="mailto:dradil.houari@gmail.com">dradil.houari@gmail.com</a>
+              </p>
+            </form>
 
             <p class="tiny muted" style="margin-top:14px;">
               <a href="legal/mentions-legales.html">Mentions légales</a> •
@@ -795,14 +841,14 @@
     <div class="container footer__bottom">
       <p class="tiny muted">© <span id="year"></span> Cabinet médical Dr Adil HOUARI. Tous droits réservés.</p>
     </div>
-  <div class="container v8-footer-legal"><a href="/legal/confidentialite.html">Confidentialité</a></div></footer>
+  </footer>
 
-  <script src="script.js?v=20261129-v8" defer></script>
+  <script src="script.js" defer></script>
 
-  <a class="fab-wa" href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20%C3%AAtre%20rappel%C3%A9(e)%20pour%20convenir%20d%E2%80%99un%20rendez-vous." target="_blank" rel="noopener" aria-label="Contacter le cabinet sur WhatsApp">
+  <a class="fab-wa" href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20prendre%20un%20rendez-vous%20au%20Cabinet%20m%C3%A9dical%20Dr%20Adil%20HOUARI.%20Merci%20de%20me%20proposer%20un%20cr%C3%A9neau." target="_blank" rel="noopener" aria-label="Contacter le cabinet sur WhatsApp">
     <span aria-hidden="true">💬</span><span class="sr-only">WhatsApp</span>
   </a>
 
-<nav class="mobile-contact" aria-label="Contact rapide"><a href="tel:+212717173088"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h4l2 5-3 2a14 14 0 0 0 7 7l2-3 5 2v4c0 1-1 2-2 2C10 22 2 14 2 5c0-1 1-2 2-2Z"/></svg><span>Appeler</span></a><a href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20%C3%AAtre%20rappel%C3%A9(e)%20pour%20convenir%20d%E2%80%99un%20rendez-vous." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-9.5 9L3 22l1.7-5.2A9 9 0 1 1 21 11.5Z"/><path d="M8 12h8"/></svg><span>WhatsApp</span></a><a href="https://share.google/kmEvQgXQUYXP6X67I" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Itinéraire</span></a></nav>
+<nav class="mobile-contact" aria-label="Contact rapide"><a href="tel:+212717173088"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h4l2 5-3 2a14 14 0 0 0 7 7l2-3 5 2v4c0 1-1 2-2 2C10 22 2 14 2 5c0-1 1-2 2-2Z"/></svg><span>Appeler</span></a><a href="https://wa.me/212717173088" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-9.5 9L3 22l1.7-5.2A9 9 0 1 1 21 11.5Z"/><path d="M8 12h8"/></svg><span>WhatsApp</span></a><a href="https://share.google/kmEvQgXQUYXP6X67I" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Itinéraire</span></a></nav>
 </body>
 </html>

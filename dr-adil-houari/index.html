@@ -25,7 +25,7 @@
   <meta property="og:image:height" content="559" />
 
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="../styles.css?v=20261129-v8" />
+  <link rel="stylesheet" href="../styles.css?v=20261129-v74" />
 
   <!-- JSON-LD: Physician -->
   <script type="application/ld+json">
@@ -114,32 +114,6 @@
 .home-v4 .qualification-copy>strong{font-weight:600}
 .home-v4 .qualification-copy>.muted{font-size:.95em}
 .home-v4 .btn .line-icon{width:18px;height:18px;flex:none}
-
-/* V8.1: each year and its description occupy explicit grid columns. */
-.home-v4 .qualification-list.v8-qualification-list>li {
-  display:grid; grid-template-columns:48px minmax(0,1fr);
-  grid-template-areas:"year qualification"; column-gap:12px;
-  align-items:start; padding:16px 0; min-width:0;
-  border-bottom:1px solid #cbd8d0;
-}
-.home-v4 .qualification-list.v8-qualification-list>li:first-child{padding-top:4px}
-.home-v4 .qualification-list.v8-qualification-list>li:last-child{padding-bottom:0;border-bottom:0}
-.home-v4 .qualification-list.v8-qualification-list .v8-qualification-year {
-  grid-area:year; position:static; inset:auto; padding:0;
-  line-height:1.6; white-space:nowrap; font-size:.85rem;
-}
-.home-v4 .qualification-list.v8-qualification-list .qualification-copy {
-  grid-area:qualification; width:100%; min-width:0; max-width:100%;
-  line-height:1.6; overflow-wrap:break-word; word-break:normal;
-}
-.home-v4 .qualification-list.v8-qualification-list .line-icon{display:none}
-.home-v4 .qualification-list.v8-qualification-list img{display:block;max-width:100%;height:auto}
-@media(max-width:420px){
-  .home-v4 .qualification-list.v8-qualification-list>li {
-    grid-template-columns:minmax(0,1fr); grid-template-areas:"year" "qualification";
-    row-gap:4px;
-  }
-}
 </style>
 </head>
 <body class="home-v4 inner-v4 has-mobile-contact home-v7">
@@ -167,7 +141,7 @@
         <a href="/#faq">FAQ</a>
         <a href="/#contact">Contact</a>
         <a class="btn btn--primary" href="tel:+212717173088">Prendre rendez-vous</a>
-        <a class="btn btn--outline btn--wa" href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20%C3%AAtre%20rappel%C3%A9(e)%20pour%20convenir%20d%E2%80%99un%20rendez-vous." target="_blank" rel="noopener" aria-label="Ouvrir WhatsApp pour contacter le cabinet">WhatsApp</a>
+        <a class="btn btn--outline btn--wa" href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20prendre%20un%20rendez-vous%20au%20Cabinet%20m%C3%A9dical%20Dr%20Adil%20HOUARI.%20Merci%20de%20me%20proposer%20un%20cr%C3%A9neau." target="_blank" rel="noopener" aria-label="Ouvrir WhatsApp pour contacter le cabinet">WhatsApp</a>
         <a class="btn btn--ghost" href="../en/" aria-label="Switch to English version">EN</a>
         <a class="btn btn--ghost" href="../ar/" aria-label="النسخة العربية">AR</a>
       </nav>
@@ -215,11 +189,11 @@
 
           <div class="card card--elev">
             <h3>Diplômes &amp; formations</h3>
-            <ul class="qualification-list v8-qualification-list">
-              <li><span class="v8-qualification-year" aria-hidden="true">2001</span><svg class="line-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v6c4 3 8 3 12 0v-6M22 9v7"/></svg><div class="qualification-copy"><strong>Diplôme de Docteur en Médecine</strong><br><span class="muted">Faculté de Médecine de Casablanca — 2001</span></div></li>
-              <li><span class="v8-qualification-year" aria-hidden="true">2004</span><svg class="line-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 4C10 4 5 7 5 14a6 6 0 0 0 6 6c7 0 10-6 9-16Z"/><path d="M3 22 15 10"/></svg><div class="qualification-copy"><strong>Formation en Allergologie</strong><br><span class="muted">Stages cliniques — Hôpital Necker, Paris — 2004</span></div></li>
-              <li><span class="v8-qualification-year" aria-hidden="true">2022</span><svg class="line-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><div class="qualification-copy"><strong>Diplôme universitaire de Médecine du Sport</strong><br><span class="muted">Université de Bordeaux — 2022</span></div></li>
-              <li><span class="v8-qualification-year" aria-hidden="true">2023</span><svg class="line-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m12 8 4 3-1.5 4.5h-5L8 11l4-3ZM12 8V3M16 11l4.5-1.5M14.5 15.5l3 4M9.5 15.5l-3 4M8 11 3.5 9.5"/></svg><div class="qualification-copy"><strong>FIFA Diploma in Football Medicine</strong><br><span class="muted">Fédération Internationale de Football Association — janvier 2023</span>
+            <ul class="qualification-list">
+              <li><svg class="line-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v6c4 3 8 3 12 0v-6M22 9v7"/></svg><div class="qualification-copy"><strong>Diplôme de Docteur en Médecine</strong><br><span class="muted">Faculté de Médecine de Casablanca — 2001</span></div></li>
+              <li><svg class="line-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 4C10 4 5 7 5 14a6 6 0 0 0 6 6c7 0 10-6 9-16Z"/><path d="M3 22 15 10"/></svg><div class="qualification-copy"><strong>Formation en Allergologie</strong><br><span class="muted">Stages cliniques — Hôpital Necker, Paris — 2004</span></div></li>
+              <li><svg class="line-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><div class="qualification-copy"><strong>Diplôme universitaire de Médecine du Sport</strong><br><span class="muted">Université de Bordeaux — 2022</span></div></li>
+              <li><svg class="line-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m12 8 4 3-1.5 4.5h-5L8 11l4-3ZM12 8V3M16 11l4.5-1.5M14.5 15.5l3 4M9.5 15.5l-3 4M8 11 3.5 9.5"/></svg><div class="qualification-copy"><strong>FIFA Diploma in Football Medicine</strong><br><span class="muted">Fédération Internationale de Football Association — janvier 2023</span>
                 <div style="margin-top:0.75rem">
                   <img src="../assets/diplome-fifa-football-medicine-2023.jpg"
                        alt="FIFA Diploma in Football Medicine – Dr Adil HOUARI, janvier 2023"
@@ -227,7 +201,7 @@
                        style="max-width:100%;border-radius:8px;border:1px solid var(--border, #e5e7eb);"
                        loading="lazy">
                 </div></div></li>
-              <li><span class="v8-qualification-year" aria-hidden="true">2025</span><svg class="line-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="6"/><path d="m9.5 9 1.5 1.5 3.5-3.5M8 14l-2 7 6-3 6 3-2-7"/></svg><div class="qualification-copy"><span class="muted">Qualifié en tant que <strong>Spécialiste en Médecine du Sport</strong> par le Conseil National de l'Ordre des Médecins — déc. 2025</span></div></li>
+              <li><svg class="line-icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="9" r="6"/><path d="m9.5 9 1.5 1.5 3.5-3.5M8 14l-2 7 6-3 6 3-2-7"/></svg><div class="qualification-copy"><span class="muted">Qualifié en tant que <strong>Spécialiste en Médecine du Sport</strong> par le Conseil National de l'Ordre des Médecins — déc. 2025</span></div></li>
             </ul>
 
             <h3 style="margin-top:1.5rem">Langues</h3>
@@ -278,7 +252,7 @@
       <div class="container">
         <header class="section__head">
           <h2>Prendre rendez-vous</h2>
-          <p class="muted">Par téléphone ou en demandant un rappel sur WhatsApp.</p>
+          <p class="muted">Par téléphone ou via le formulaire ci-dessous.</p>
         </header>
         <div class="grid grid--2">
 
@@ -290,7 +264,7 @@
               <a href="tel:+212521249030" class="btn btn--ghost">+212 5 21 24 90 30</a>
             </p>
             <p style="margin-top:0.75rem">
-              <a href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20%C3%AAtre%20rappel%C3%A9(e)%20pour%20convenir%20d%E2%80%99un%20rendez-vous."
+              <a href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20prendre%20rendez-vous%20%E2%80%94%20Cabinet%20m%C3%A9dical%20Dr%20Adil%20HOUARI."
                  class="btn btn--wa"
                  target="_blank"
                  rel="noopener noreferrer"
@@ -320,7 +294,48 @@
           </div>
 
           <div class="card card--elev">
-            <div class="v8-callback" id="contact-form"><p>Pour un rendez-vous ou une information administrative, contactez directement le cabinet. Le formulaire en ligne est temporairement indisponible.</p><div class="v8-contact-actions"><a class="btn btn--primary" href="tel:+212717173088">Appeler le cabinet</a><a class="btn btn--outline" href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20%C3%AAtre%20rappel%C3%A9(e)%20pour%20convenir%20d%E2%80%99un%20rendez-vous." target="_blank" rel="noopener noreferrer">Demander un rappel sur WhatsApp</a></div><p class="tiny muted">Ne transmettez pas de symptômes, résultats d’examens, ordonnances ou autres données médicales par WhatsApp ou email. En cas d’urgence, contactez les services d’urgence.</p><p class="tiny"><a href="/legal/confidentialite.html">Confidentialité</a></p></div>
+            <form class="form"
+                  id="contact-form"
+                  novalidate
+                  aria-label="Formulaire de demande de rendez-vous">
+              <input type="hidden" name="access_key" value="918ebe93-59d9-4e98-8cf9-ec641cb0d531">
+              <input type="hidden" name="subject" value="Demande de rendez-vous — adilhouari.pro">
+              <input type="hidden" name="from_name" value="Site adilhouari.pro">
+              <input type="hidden" name="redirect" value="false">
+              <div class="hp-field" aria-hidden="true">
+                <label for="hp_website">Ne pas remplir</label>
+                <input type="text" id="hp_website" name="hp_website" tabindex="-1" autocomplete="off">
+              </div>
+              <div class="field">
+                <label for="name">Nom complet <span aria-hidden="true">*</span></label>
+                <input type="text" id="name" name="name" required autocomplete="name"
+                       aria-required="true" aria-describedby="name-hint">
+                <span class="hint" id="name-hint">Prénom et nom de famille</span>
+              </div>
+              <div class="field">
+                <label for="phone">Téléphone <span aria-hidden="true">*</span></label>
+                <input type="tel" id="phone" name="phone" required autocomplete="tel"
+                       aria-required="true" placeholder="0X XX XX XX XX">
+              </div>
+              <div class="field">
+                <label for="reason">Motif <span aria-hidden="true">*</span></label>
+                <select id="reason" name="reason" required aria-required="true">
+                  <option value="">Choisir…</option>
+                  <option value="Consultation médecine générale" selected>Consultation médecine générale</option>
+                  <option value="Bilan allergie / Prick test">Bilan allergie / Prick test</option>
+                  <option value="Médecine du sport">Médecine du sport</option>
+                  <option value="Visite médicale permis de conduire">Visite médicale permis de conduire</option>
+                  <option value="Autre">Autre</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="message">Message (optionnel)</label>
+                <textarea id="message" name="message" rows="3"
+                          placeholder="Précisions éventuelles…"></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary">Envoyer la demande</button>
+              <div class="form-result" id="form-result" role="status" aria-live="polite" hidden></div>
+            </form>
           </div>
 
         </div>
@@ -352,9 +367,9 @@
     <div class="container footer__bottom">
       <p class="tiny muted">© 2026 Dr Adil HOUARI. Tous droits réservés.</p>
     </div>
-  <div class="container v8-footer-legal"><a href="/legal/confidentialite.html">Confidentialité</a></div></footer>
+  </footer>
 
-  <a href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20%C3%AAtre%20rappel%C3%A9(e)%20pour%20convenir%20d%E2%80%99un%20rendez-vous."
+  <a href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20prendre%20rendez-vous%20%E2%80%94%20Cabinet%20m%C3%A9dical%20Dr%20Adil%20HOUARI."
      class="fab-wa"
      target="_blank"
      rel="noopener noreferrer"
@@ -364,7 +379,7 @@
     </svg>
   </a>
 
-  <script src="../script.js?v=20261129-v8"></script>
-<nav class="mobile-contact" aria-label="Contact rapide"><a href="tel:+212717173088"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h4l2 5-3 2a14 14 0 0 0 7 7l2-3 5 2v4c0 1-1 2-2 2C10 22 2 14 2 5c0-1 1-2 2-2Z"/></svg><span>Appeler</span></a><a href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20%C3%AAtre%20rappel%C3%A9(e)%20pour%20convenir%20d%E2%80%99un%20rendez-vous." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-9.5 9L3 22l1.7-5.2A9 9 0 1 1 21 11.5Z"/><path d="M8 12h8"/></svg><span>WhatsApp</span></a><a href="https://share.google/kmEvQgXQUYXP6X67I" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Itinéraire</span></a></nav>
+  <script src="../script.js"></script>
+<nav class="mobile-contact" aria-label="Contact rapide"><a href="tel:+212717173088"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h4l2 5-3 2a14 14 0 0 0 7 7l2-3 5 2v4c0 1-1 2-2 2C10 22 2 14 2 5c0-1 1-2 2-2Z"/></svg><span>Appeler</span></a><a href="https://wa.me/212717173088" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-9.5 9L3 22l1.7-5.2A9 9 0 1 1 21 11.5Z"/><path d="M8 12h8"/></svg><span>WhatsApp</span></a><a href="https://share.google/kmEvQgXQUYXP6X67I" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Itinéraire</span></a></nav>
 </body>
 </html>

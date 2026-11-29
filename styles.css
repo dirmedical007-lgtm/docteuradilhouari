@@ -1513,23 +1513,3 @@ html:not([dir=rtl]) .home-v7.inner-v4 .numbered-clinical h2{font-family:Manrope,
  .home-v7.inner-v4 .bio-v74 .bio-portrait{max-width:320px;justify-self:center}
  html:not([dir=rtl]) .home-v7.inner-v4 .hero--inner h1{font-size:clamp(2.2rem,8vw,3.2rem);text-wrap:initial}
 }
-
-/* V8 — contact privacy, accessibility and scientific resources. */
-.home-v4 .v8-callback{display:grid;gap:14px}
-.home-v4 .v8-callback p{margin:0;line-height:1.65}
-.home-v4 .v8-contact-actions{display:flex;flex-wrap:wrap;gap:10px}
-.home-v4 .v8-contact-actions .btn{min-height:44px}
-.home-v4 .v8-map{display:grid;gap:12px;min-height:180px;align-content:center;padding:22px;background:#f9f8f4;border:1px solid #d3ddd5;color:#163d42}
-.home-v4 .v8-map p{margin:0}
-.home-v4 .v8-map .btn{justify-self:start}
-.home-v4 .v8-map iframe{display:block;width:100%;height:260px;border:0}
-.home-v4 .v8-reference{background:#e7eee7;border-top:1px solid #d3ddd5}
-.home-v4 .v8-reference p{max-width:70ch}
-.home-v4 .v8-footer-legal{padding-block:12px;font-size:.85rem}
-.home-v4 .v8-qualification-list>li{position:relative;padding-inline-start:54px;border-bottom:1px solid #d3ddd5;padding-block:15px;align-items:flex-start}
-.home-v4 .v8-qualification-list>li>.line-icon{display:none}
-.home-v4 .v8-qualification-year{position:absolute;inset-inline-start:0;top:17px;font-size:.85rem;color:#526e70;font-variant-numeric:tabular-nums;font-weight:600}
-.home-v4 :focus-visible{outline:3px solid #2b6b5c;outline-offset:3px}
-.home-v7 .header :focus-visible,.home-v7 .hero :focus-visible,.home-v7.inner-v4 .footer :focus-visible{outline-color:#b9e7cf}
-@media(max-width:480px){.home-v4 .v8-contact-actions .btn{width:100%}.home-v4 .v8-map{padding:16px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.home-v4 *, .home-v4 *::before,.home-v4 *::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}

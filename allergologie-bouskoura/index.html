@@ -13,7 +13,7 @@
   <link rel="alternate" hreflang="ar" href="https://adilhouari.pro/ar/allergologie-bouskoura/">
   <link rel="alternate" hreflang="x-default" href="https://adilhouari.pro/allergologie-bouskoura/">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../styles.css?v=20261129-v8">
+  <link rel="stylesheet" href="../styles.css?v=20261129-v74">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -153,7 +153,7 @@
         <a href="/#faq">FAQ</a>
         <a href="/#contact">Contact</a>
         <a class="btn btn--primary" href="tel:+212717173088">Prendre rendez-vous</a>
-        <a class="btn btn--outline btn--wa" href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20%C3%AAtre%20rappel%C3%A9(e)%20pour%20convenir%20d%E2%80%99un%20rendez-vous." target="_blank" rel="noopener" aria-label="Ouvrir WhatsApp pour contacter le cabinet">WhatsApp</a>
+        <a class="btn btn--outline btn--wa" href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20prendre%20un%20rendez-vous%20au%20Cabinet%20m%C3%A9dical%20Dr%20Adil%20HOUARI.%20Merci%20de%20me%20proposer%20un%20cr%C3%A9neau." target="_blank" rel="noopener" aria-label="Ouvrir WhatsApp pour contacter le cabinet">WhatsApp</a>
         <a class="btn btn--ghost" href="../en/" aria-label="Switch to English version">EN</a>
         <a class="btn btn--ghost" href="../ar/" aria-label="النسخة العربية">AR</a>
       </nav>
@@ -233,7 +233,7 @@
       <div class="container">
         <header class="section__head">
           <h2>Prendre rendez-vous</h2>
-          <p class="muted">Par téléphone ou en demandant un rappel sur WhatsApp.</p>
+          <p class="muted">Par téléphone ou via le formulaire ci-dessous.</p>
         </header>
 
         <div class="grid grid--2">
@@ -244,7 +244,7 @@
               <a class="btn btn--primary" href="tel:+212717173088">+212 7 17 17 30 88</a>
               <a class="btn btn--outline" href="tel:+212521249030">+212 5 21 24 90 30</a>
             </div>
-            <a href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20%C3%AAtre%20rappel%C3%A9(e)%20pour%20convenir%20d%E2%80%99un%20rendez-vous."
+            <a href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20prendre%20rendez-vous%20pour%20un%20bilan%20allergie%20%2F%20prick%20test%20%E2%80%94%20Cabinet%20Dr%20Adil%20HOUARI."
                class="btn btn--wa" style="margin-top:0.75rem;display:inline-flex"
                target="_blank" rel="noopener noreferrer">
               💬 WhatsApp
@@ -261,8 +261,43 @@
           </div>
 
           <div class="card card--elev">
-            <h3>Demander un rappel</h3>
-            <div class="v8-callback" id="contact-form"><p>Pour un rendez-vous ou une information administrative, contactez directement le cabinet. Le formulaire en ligne est temporairement indisponible.</p><div class="v8-contact-actions"><a class="btn btn--primary" href="tel:+212717173088">Appeler le cabinet</a><a class="btn btn--outline" href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20%C3%AAtre%20rappel%C3%A9(e)%20pour%20convenir%20d%E2%80%99un%20rendez-vous." target="_blank" rel="noopener noreferrer">Demander un rappel sur WhatsApp</a></div><p class="tiny muted">Ne transmettez pas de symptômes, résultats d’examens, ordonnances ou autres données médicales par WhatsApp ou email. En cas d’urgence, contactez les services d’urgence.</p><p class="tiny"><a href="/legal/confidentialite.html">Confidentialité</a></p></div>
+            <h3>Envoyer un message</h3>
+            <form class="form" id="contact-form" novalidate>
+              <input type="hidden" name="access_key" value="918ebe93-59d9-4e98-8cf9-ec641cb0d531" />
+              <input type="hidden" name="subject" value="Consultation allergie (FR) — adilhouari.pro" />
+              <input type="hidden" name="from_name" value="Cabinet médical Dr Adil HOUARI" />
+              <div class="hp-field" aria-hidden="true">
+                <label for="hp_website">Site web</label>
+                <input id="hp_website" name="hp_website" type="text" tabindex="-1" autocomplete="off" />
+              </div>
+              <div class="field">
+                <label for="name">Nom</label>
+                <input id="name" name="name" type="text" autocomplete="name" required />
+                <p class="hint">Veuillez renseigner votre nom.</p>
+              </div>
+              <div class="field">
+                <label for="phone">Téléphone</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="0X XX XX XX XX" />
+                <p class="hint">Veuillez renseigner un numéro de téléphone.</p>
+              </div>
+              <div class="field">
+                <label for="reason">Motif</label>
+                <select id="reason" name="reason" required>
+                  <option value="">Choisir…</option>
+                  <option value="Bilan allergie / Prick test" selected>Bilan allergie / Prick test</option>
+                  <option value="Rendez-vous">Demande de rendez-vous</option>
+                  <option value="Information">Information</option>
+                  <option value="Autre">Autre</option>
+                </select>
+                <p class="hint">Veuillez sélectionner un motif.</p>
+              </div>
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Symptômes, allergènes suspectés..."></textarea>
+              </div>
+              <button class="btn btn--primary" type="submit">Envoyer le message</button>
+              <div id="form-result" class="form-result" role="alert" aria-live="polite"></div>
+            </form>
           </div>
         </div>
       </div>
@@ -322,7 +357,7 @@
       </div>
     </section>
 
-  <section class="section v8-reference" aria-label="Pour approfondir"><div class="container"><h2>Pour approfondir</h2><p><a href="https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/allergy-testing" target="_blank" rel="noopener noreferrer">AAAAI — Tests allergologiques (en anglais)</a></p><p><a href="/dr-adil-houari/">Présentation et qualifications du Dr Adil Houari</a></p></div></section></main>
+  </main>
 
   <footer class="footer" role="contentinfo">
     <div class="container footer__grid">
@@ -347,9 +382,9 @@
     <div class="container footer__bottom">
       <p class="tiny muted">© 2026 Dr Adil HOUARI. Tous droits réservés.</p>
     </div>
-  <div class="container v8-footer-legal"><a href="/legal/confidentialite.html">Confidentialité</a></div></footer>
+  </footer>
 
-  <a href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20%C3%AAtre%20rappel%C3%A9(e)%20pour%20convenir%20d%E2%80%99un%20rendez-vous."
+  <a href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20prendre%20rendez-vous%20pour%20un%20bilan%20allergie%20%2F%20prick%20test%20%E2%80%94%20Cabinet%20Dr%20Adil%20HOUARI."
      class="fab-wa"
      target="_blank"
      rel="noopener noreferrer"
@@ -359,7 +394,7 @@
     </svg>
   </a>
 
-  <script src="../script.js?v=20261129-v8"></script>
-<nav class="mobile-contact" aria-label="Contact rapide"><a href="tel:+212717173088"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h4l2 5-3 2a14 14 0 0 0 7 7l2-3 5 2v4c0 1-1 2-2 2C10 22 2 14 2 5c0-1 1-2 2-2Z"/></svg><span>Appeler</span></a><a href="https://wa.me/212717173088?text=Bonjour%2C%20je%20souhaite%20%C3%AAtre%20rappel%C3%A9(e)%20pour%20convenir%20d%E2%80%99un%20rendez-vous." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-9.5 9L3 22l1.7-5.2A9 9 0 1 1 21 11.5Z"/><path d="M8 12h8"/></svg><span>WhatsApp</span></a><a href="https://share.google/kmEvQgXQUYXP6X67I" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Itinéraire</span></a></nav>
+  <script src="../script.js"></script>
+<nav class="mobile-contact" aria-label="Contact rapide"><a href="tel:+212717173088"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h4l2 5-3 2a14 14 0 0 0 7 7l2-3 5 2v4c0 1-1 2-2 2C10 22 2 14 2 5c0-1 1-2 2-2Z"/></svg><span>Appeler</span></a><a href="https://wa.me/212717173088" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a9 9 0 0 1-9.5 9L3 22l1.7-5.2A9 9 0 1 1 21 11.5Z"/><path d="M8 12h8"/></svg><span>WhatsApp</span></a><a href="https://share.google/kmEvQgXQUYXP6X67I" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Itinéraire</span></a></nav>
 </body>
 </html>
