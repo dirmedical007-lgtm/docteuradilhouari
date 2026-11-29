@@ -1483,3 +1483,33 @@ html[dir=rtl] .home-v7 .v7-grid::after{background:linear-gradient(270deg,#0b2e2c
  .home-v7 .header .nav.is-open{display:flex}
  .home-v7 .header .nav a{display:block;white-space:normal;padding:12px;min-height:44px}
 }
+
+/* V7.4 — the homepage visual identity on all interior pages. */
+.home-v7.inner-v4{--paper:#f9f8f4;--ink:#163d42;--border:#d3ddd5;background:var(--paper)}
+.home-v7.inner-v4 .hero--inner{background:radial-gradient(ellipse at 78% 30%,#285e56 0%,#0d302f 56%,#092726 100%);color:var(--v7-ivory);padding-block:clamp(36px,5vw,72px)}
+.home-v7.inner-v4 .hero--inner .hero__grid{width:min(1200px,calc(100% - clamp(20px,4vw,52px)*2));max-width:none}
+.home-v7.inner-v4 .hero--inner .hero__text{padding:0;max-width:940px}
+html:not([dir=rtl]) .home-v7.inner-v4 .hero--inner h1{font-family:"Libre Caslon Display",Georgia,serif;font-size:clamp(2.4rem,5vw,4.2rem);font-weight:400;line-height:1.12;letter-spacing:-.015em;color:var(--v7-ivory);max-width:30ch;text-wrap:balance}
+.home-v7.inner-v4 .hero--inner .hero__lead,.home-v7.inner-v4 .hero--inner .lead{color:#e6f3eb}
+.home-v7.inner-v4 .hero--inner .breadcrumb a,.home-v7.inner-v4 .hero--inner .breadcrumb li[aria-current=page]{color:var(--v7-mint)}
+.home-v7.inner-v4 .hero--inner .btn--primary,.home-v7.inner-v4 .btn--primary{background:#123d36;color:#fff;border-color:#123d36;box-shadow:none}
+.home-v7.inner-v4 .hero--inner .btn--primary,.home-v7.inner-v4 .header .nav .btn--primary{background:#b9e7cf;color:#0c3833;border-color:#b9e7cf}
+.home-v7.inner-v4 .hero--inner .btn--ghost{background:transparent;color:var(--v7-ivory);border:1px solid #c6dfd177}
+.home-v7.inner-v4 .hero--inner .btn{border-radius:26px;padding:12px 20px;min-height:48px}
+.home-v7.inner-v4 main .btn:not(.hero--inner .btn){border-radius:10px}
+html:not([dir=rtl]) .home-v7.inner-v4 main h2:not(.appointment-card h2){font-family:"Libre Caslon Display",Georgia,serif;font-weight:400}
+html:not([dir=rtl]) .home-v7.inner-v4 .numbered-clinical h2{font-family:Manrope,system-ui,sans-serif;font-weight:500}
+.home-v7.inner-v4 .section--alt{background:#e7eee7}
+.home-v7.inner-v4 .footer{background:#0b302e;color:#e6f3eb;border-top:1px solid #c6dfd126}
+.home-v7.inner-v4 .footer :is(a,h2,h3,strong,.muted,.tiny,p,.footer__bottom){color:#e6f3eb}
+.home-v7.inner-v4 .footer .footer__bottom{border-color:#c6dfd144}
+.home-v7.inner-v4 .header .nav a[aria-current=page]{border-bottom:2px solid var(--v7-mint)}
+.home-v7.inner-v4 .header .nav .btn--ghost{background:transparent;color:var(--v7-ivory)}
+.home-v7.inner-v4 .bio-v74 .hero__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,320px);gap:clamp(24px,5vw,64px);align-items:center}
+.home-v7.inner-v4 .bio-v74 .bio-portrait{display:block;width:100%;height:auto;aspect-ratio:640/601;object-fit:cover;border-radius:12px;border:1px solid #b9e7cf44}
+.home-v7.inner-v4 .bio-v74 .bio-title{color:var(--v7-mint);font-weight:600;font-size:clamp(1.1rem,2vw,1.45rem);margin:0 0 14px;line-height:1.5}
+@media(max-width:760px){
+ .home-v7.inner-v4 .bio-v74 .hero__grid{grid-template-columns:minmax(0,1fr);gap:24px}
+ .home-v7.inner-v4 .bio-v74 .bio-portrait{max-width:320px;justify-self:center}
+ html:not([dir=rtl]) .home-v7.inner-v4 .hero--inner h1{font-size:clamp(2.2rem,8vw,3.2rem);text-wrap:initial}
+}
