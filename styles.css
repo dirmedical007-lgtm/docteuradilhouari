@@ -1513,3 +1513,6 @@ html:not([dir=rtl]) .home-v7.inner-v4 .numbered-clinical h2{font-family:Manrope,
  .home-v7.inner-v4 .bio-v74 .bio-portrait{max-width:320px;justify-self:center}
  html:not([dir=rtl]) .home-v7.inner-v4 .hero--inner h1{font-size:clamp(2.2rem,8vw,3.2rem);text-wrap:initial}
 }
+
+/* Physician biography title — match header typography. */
+html:not([dir=rtl]) .home-v7.inner-v4 .bio-v74 h1#hero-title{font-family:Manrope,system-ui,sans-serif;font-weight:500}
