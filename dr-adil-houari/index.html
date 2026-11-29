@@ -114,6 +114,32 @@
 .home-v4 .qualification-copy>strong{font-weight:600}
 .home-v4 .qualification-copy>.muted{font-size:.95em}
 .home-v4 .btn .line-icon{width:18px;height:18px;flex:none}
+
+/* V8.1: each year and its description occupy explicit grid columns. */
+.home-v4 .qualification-list.v8-qualification-list>li {
+  display:grid; grid-template-columns:48px minmax(0,1fr);
+  grid-template-areas:"year qualification"; column-gap:12px;
+  align-items:start; padding:16px 0; min-width:0;
+  border-bottom:1px solid #cbd8d0;
+}
+.home-v4 .qualification-list.v8-qualification-list>li:first-child{padding-top:4px}
+.home-v4 .qualification-list.v8-qualification-list>li:last-child{padding-bottom:0;border-bottom:0}
+.home-v4 .qualification-list.v8-qualification-list .v8-qualification-year {
+  grid-area:year; position:static; inset:auto; padding:0;
+  line-height:1.6; white-space:nowrap; font-size:.85rem;
+}
+.home-v4 .qualification-list.v8-qualification-list .qualification-copy {
+  grid-area:qualification; width:100%; min-width:0; max-width:100%;
+  line-height:1.6; overflow-wrap:break-word; word-break:normal;
+}
+.home-v4 .qualification-list.v8-qualification-list .line-icon{display:none}
+.home-v4 .qualification-list.v8-qualification-list img{display:block;max-width:100%;height:auto}
+@media(max-width:420px){
+  .home-v4 .qualification-list.v8-qualification-list>li {
+    grid-template-columns:minmax(0,1fr); grid-template-areas:"year" "qualification";
+    row-gap:4px;
+  }
+}
 </style>
 </head>
 <body class="home-v4 inner-v4 has-mobile-contact home-v7">
